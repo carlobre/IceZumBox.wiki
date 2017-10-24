@@ -36,9 +36,10 @@ La caja que veis en las imágenes se ha impreso con los siguientes **parámetros
 
 Este lo cortaremos, de manera que obtengamos dos rectángulos de 10x2 mm. Estos los pegaremos en las bisagras delanteras, en el hueco para ellas.
 
-### Paso 2: Colocar la Icezum Alhambra sobre el soporte
+### Paso 3: Colocar la Icezum Alhambra dentro de la caja
 
-### Paso 3: Presionar hasta escuchar un "clac"
+Una vez la tengamos dentro ya la tendremos lista.
+
 
 ## Descargas
 
