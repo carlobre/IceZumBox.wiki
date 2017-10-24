@@ -1,11 +1,11 @@
 
 # Caja imprimible en 3D para la Icezum Alhambra
 
-![](https://github.com/FPGAwars/Icezum-Alhambra-3D-support/raw/master/wiki/Icezum-alhambra-support-01.jpg)
+![](https://github.com/carlobre/IzeZumBox/Imagenes/IceZumBox1.png)
 
 ## Repositorio
 
-[Github repo](https://github.com/carlobre/IceZumBox)
+[Documentos del Repositorio](https://github.com/carlobre/IceZumBox)
 
 ## Introducción
 
