@@ -1,7 +1,7 @@
 
 # Caja imprimible en 3D para la Icezum Alhambra
 
-
+![](IceZumBox/Imagenes/IceZumBox0.jpg)
 ![](https://github.com/carlobre/IceZumBox/Imagenes/IceZumBox1.jpg)
 
 ## Repositorio
