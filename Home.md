@@ -20,7 +20,7 @@ Los pasos para tener el soporte son los siguientes:
 
 ![](https://github.com/carlobre/IceZumBox/raw/master/Imagenes/IceZumBox3.jpg)
 
-Elegimos el fichero .STL desde la sección de descarga e imprimir
+Elegimos el fichero .STL desde la sección de descarga y lo llevamos a nuestra impresora.
 
 La caja que veis en las imágenes se ha impreso con los siguientes **parámetros**:
 
@@ -34,7 +34,8 @@ La caja que veis en las imágenes se ha impreso con los siguientes **parámetros
 
 ### Paso 2: Nos hacemos de un imán de la Nevera
 
-Este lo cortaremos, de manera que obtengamos dos rectángulos de 10x2 mm. Estos los pegaremos en las bisagras delanteras, en el hueco para ellas.
+Una vez que la tengamos impresa, necesitaremos de unos imanes. Yo he utilizado uno de los imanes de propaganda de la nevera.
+Este lo cortaremos, de manera que obtengamos dos rectángulos de 10x1 mm. y los pegaremos en las bisagras delanteras, en el hueco que hay para estos.
 
 ### Paso 3: Colocar la Icezum Alhambra dentro de la caja
 
