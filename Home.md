@@ -18,7 +18,7 @@ Los pasos para tener el soporte son los siguientes:
 
 ### Paso 1: Imprimir el soporte en 3D
 
-![](https://github.com/carlobre/IceZumBox/raw/master/Imagenes/IceZumBox0.jpg)
+![](https://github.com/carlobre/IceZumBox/raw/master/Imagenes/IceZumBox3.jpg)
 
 Elegimos el fichero .STL desde la sección de descarga e imprimir
 
