@@ -10,7 +10,7 @@
 ## Introducción
 
 Caja para la tarjeta con FPGA [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki). Esta caja esta diseñada con el único fin de salvaguardar nuestra tarjeta cuando la llevamos en el bolso junto con otros elementos.
-La placa se encaja dentro de la caja y tiene una tapa con cierre magnético.
+La placa se coloca dentro de la caja y tiene una tapa con cierre magnético.
 
  ## Montaje
 
