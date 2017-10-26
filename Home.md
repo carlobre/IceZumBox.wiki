@@ -1,7 +1,7 @@
 
 # Caja imprimible en 3D para la Icezum Alhambra
 
-![](https://github.com/carlobre/IceZumBox/raw/master/Imagenes/IceZumBox0.jpg)
+![](https://github.com/carlobre/IceZumBox/raw/master/Imagenes/20171026_084111.jpg)
 
 ## Repositorio
 
@@ -32,10 +32,10 @@ La caja que veis en las imágenes se ha impreso con los siguientes **parámetros
 * **Velocidad**: 40mm/s
 * **Plugin**: Pause at height(4.4/25/25/0/5)
 
-### Paso 2: Nos hacemos de un imán de la Nevera
+### Paso 2: Nos hacemos de un imán 
 
-Una vez que la tengamos impresa, necesitaremos de unos imanes. Yo he utilizado uno de los imanes de propaganda de la nevera.
-Este lo cortaremos, de manera que obtengamos dos rectángulos de 10x1 mm. y los pegaremos en las bisagras delanteras, en el hueco que hay para estos.
+Una vez que la tengamos impresa, necesitaremos de unos imanes. Yo he utilizado uno de los imanes de de neodimio.
+Estos son rectangulares de 5x1 mm. y los pegaremos en las bisagras delanteras, en el hueco que hay para estos.
 
 ### Paso 3: Colocar la Icezum Alhambra dentro de la caja
 
