@@ -35,7 +35,7 @@ La caja que veis en las imágenes se ha impreso con los siguientes **parámetros
 ### Paso 2: Nos hacemos de un imán 
 
 Una vez que la tengamos impresa, necesitaremos de unos imanes. Yo he utilizado uno de los imanes de de neodimio.
-Estos son rectangulares de 5x1 mm. y los pegaremos en las bisagras delanteras, en el hueco que hay para estos.
+Estos son rectangulares de 5x5x1 mm. y los pegaremos en las bisagras delanteras, en el hueco que hay para estos.
 
 ### Paso 3: Colocar la Icezum Alhambra dentro de la caja
 
@@ -46,9 +46,8 @@ Una vez la tengamos dentro ya la tendremos lista.
 
 | Fichero       | Descripción |
 | ------------- |-------------|
-| []() |   |
-| []() |  |
-| []() |   |
+| [Archivo stl](https://github.com/carlobre/IceZumBox/Files/IceZumBox.stl) |  Archivo listo para cargar en el fileteado |
+
 
 ## Fotos
 
