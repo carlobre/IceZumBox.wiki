@@ -1,7 +1,7 @@
 
 # Caja imprimible en 3D para la Icezum Alhambra
 
-![](https://github.com/carlobre/IceZumBox/raw/master/Imagenes/20171026_084111.jpg)
+![](https://github.com/carlobre/IceZumBox/raw/master/Imagenes/IceZumBox6.jpg)
 
 ## Repositorio
 
@@ -52,10 +52,13 @@ Una vez la tengamos dentro ya la tendremos lista.
 
 ## Fotos
 
-| [Album de fotos en Google]()   |           |
+| [Album de fotos en Google](https://photos.app.goo.gl/H3KpeAgKtTvNKZ6Y2)   |           |
 |------------|----------|
-| [[|width=300px]]     | [[|width=300px]] | 
-| [[|width=300px]]     | [[|width=300px]] | 
+|[[https://github.com/carlobre/IceZumBox/raw/master/Imagenes/IceZumBox15.jpg]] | [[https://github.com/carlobre/IceZumBox/raw/master/Imagenes/IceZumBox16.jpg]]  | 
+|[[https://github.com/carlobre/IceZumBox/raw/master/Imagenes/IceZumBox17.jpg]] | [[https://github.com/carlobre/IceZumBox/raw/master/Imagenes/IceZumBox18.jpg]]  | 
+|[[https://github.com/carlobre/IceZumBox/raw/master/Imagenes/IceZumBox5.jpg]] | [[https://github.com/carlobre/IceZumBox/raw/master/Imagenes/IceZumBox8.jpg]]  | 
+|[[https://github.com/carlobre/IceZumBox/raw/master/Imagenes/IceZumBox7.jpg]] | [[https://github.com/carlobre/IceZumBox/raw/master/Imagenes/IceZumBox9.jpg]]  | 
+|[[https://github.com/carlobre/IceZumBox/raw/master/Imagenes/IceZumBox13.jpg]]| [[https://github.com/carlobre/IceZumBox/raw/master/Imagenes/IceZumBox14.jpg]] | 
 
 ## Autor
 [Juan Carlos Obregón](https://github.com/carlobre) (Carlobre)
