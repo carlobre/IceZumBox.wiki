@@ -61,3 +61,7 @@ Una vez la tengamos dentro ya la tendremos lista.
 
 ## Autor
 [Juan Carlos Obregón](https://github.com/carlobre) (Carlobre)
+
+## Licencia
+
+<a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Licencia de Creative Commons" style="border-width:0" src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-sa.png" /></a><br />Este trabajo está bajo una <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">licencia de Creative Commons Reconocimiento-CompartirIgual 4.0 Internacional</a>.
